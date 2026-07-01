@@ -1,0 +1,24 @@
+CSE Computer Science & Engineering
+EEE Electrical & Electronic Engineering
+ICE Information & Communication Engineering
+Chem Chemistry
+Math Mathematics
+
+YEAR 1 1st Year
+YEAR 2 2nd Year
+YEAR 3 3rd Year
+YEAR 4 4th Year
+
+SEM 1 1st Semester
+SEM 2 2nd Semester
+
+COURSE 1 Software Engineering
+COURSE 2 Database Management Systems
+COURSE 3 Web Engineering
+COURSE 4 Compiler Design
+COURSE 5 Engineering Ethics
+COURSE 6 Communication Engineering
+COURSE 7 Mobile Application Development
+
+TYPE 1 Theory
+TYPE 2 Lab
