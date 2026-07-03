@@ -1,0 +1,19 @@
+Grammar
+E->TP
+P->@
+P->+TP
+T->FQ
+Q->@
+Q->*FQ
+F->i
+F->(E)
+
+FIRST
+E ( i
+P + @
+T ( i
+Q * @
+F ( i
+
+INPUT
+i+i*i$

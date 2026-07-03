@@ -34,6 +34,7 @@ void reduce()
 int main()
 {
     freopen("10.txt", "r", stdin);
+    // freopen("output.txt", "w", stdout);  
     string production;
     int n;
     cin >> n;
