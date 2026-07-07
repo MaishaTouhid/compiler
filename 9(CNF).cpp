@@ -8,10 +8,7 @@ using namespace std;
 
 static bool inList(const vector<string>& a, const string& x) {
     return find(a.begin(), a.end(), x) != a.end();
-    /*
-    for (auto &t : a) if (t == x) return true;
-    return false;
-    */
+   
 }
 
 int main() {

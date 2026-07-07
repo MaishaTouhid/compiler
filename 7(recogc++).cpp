@@ -23,9 +23,9 @@ bool isOp(const string& s) {
 }
 
 bool isId(const string& s) {
-    if (s.empty() || isdigit((unsigned char)s[0])) return false;
+    if (s.empty() || isdigit(s[0])) return false;
     for (char c : s) {
-        if (c != '_' && !isalnum((unsigned char)c)) return false;
+        if (c != '_' && !isalnum(c)) return false;
     }
     return true;
 }
@@ -39,7 +39,7 @@ bool isNum(const string& s) {
     int dot = 0;
     for (char c : s) {
         if (c == '.') dot++;
-        else if (!isdigit((unsigned char)c)) return false;
+        else if (!isdigit(c)) return false;
         if (dot > 1) return false;
     }
     return true;
